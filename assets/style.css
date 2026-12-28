@@ -1,0 +1,71 @@
+/* SmartSpend Custom Styling for Streamlit */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
+
+html, body, [class*="css"] {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  letter-spacing: -0.02em;
+}
+
+.metric-card {
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(17, 26, 44, 0.85);
+}
+
+.metric-card-light {
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+.metric-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  opacity: 0.72;
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.55rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric-income { color: #10B981; }
+.metric-expense { color: #EF4444; }
+.metric-ai { color: #6366F1; }
+
+.metric-sub {
+  font-size: 0.76rem;
+  opacity: 0.68;
+  margin-top: 6px;
+}
+
+.insight-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  margin-bottom: 10px;
+}
+
+.insight-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.stButton > button {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+div[data-testid="stSidebar"] {
+  border-right: 1px solid rgba(148, 163, 184, 0.16);
+}
