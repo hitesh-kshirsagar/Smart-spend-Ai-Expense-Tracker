@@ -2,7 +2,7 @@
 ## Features
 - **Authentication & Isolation:** Registration, login, logout, salted `bcrypt` password hashing, and one-click **Continue as Demo User** mode. Every database query is strictly filtered by `user_id`.
 - **Dashboard:** Income, Expenses, Available Balance, Monthly Savings KPIs, Monthly Income vs Expense chart, Category Donut chart, Weekly Spending chart, Budget Progress alerts, AI Insights, and Recent Transactions.
-- **Income & Expense Entry:** Full validation, payment methods, notes, and optional **Gemini AI Expense Categorization** (with manual override and offline safety).
+- **Income & Expense Entry:** Full validation, payment methods, notes, and optional **Gemini AI Expense Categorization** .
 - **Transaction History:** Live search, type/category/date filters, sorting, editing, deletion, and formula-safe CSV export.
 - **Monthly Budgets:** Category-wise limits with automatic **80% warning** and **exceeded budget** alerts.
 - **SmartSpend AI Assistant:** Chatbot backed strictly by exact SQLAlchemy calculations before calling Gemini.
